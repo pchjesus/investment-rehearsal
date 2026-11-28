@@ -41,7 +41,7 @@
 
 토스증권. (n.d.). *자주 묻는 질문: 환전·해외주식 주문*. https://corp.tossinvest.com/ko/faq?searchTitleKeyword=%ED%99%98%EC%A0%84
 
-미래에셋증권. (n.d.). *FAQ: 환전환율과 기준환율 등 해외주식 안내*. https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1296&curPage=1&direction=0&listType=1&searchEndDay=24&searchEndMonth=09&searchEndYear=2026&searchStartDay=24&searchStartMonth=09&searchStartYear=2025&searchType=2&startId=09omj04
+미래에셋증권. (n.d.). *FAQ: 환전환율과 기준환율 등 해외주식 안내*. https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1296
 
 키움증권. (n.d.). *해외주식 당일매매 [2161]*. https://download.kiwoom.com/htsg_help/kiwoom_fx/2161.html
 
