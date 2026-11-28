@@ -281,6 +281,88 @@
   .help-step{padding:10px}
 }
 @media(prefers-reduced-motion:reduce){.effect-fill{transition:none}html{scroll-behavior:auto}}
+
+/* v1.2 DESKTOP REVIEW — concise, judge-friendly pitch around a functioning MTS */
+.desktop-hero,.desktop-aside{display:none}
+@media(min-width:1100px){
+  :root{--w:418px}
+  html{scroll-behavior:smooth}
+  body{background:radial-gradient(ellipse at 68% 57%,rgba(221,242,235,.42) 0,rgba(246,250,249,.2) 37%,transparent 68%),#f5f8f8}
+  .layout{max-width:1536px;margin:0 auto;padding:27px clamp(21px,3vw,44px) 45px}
+  .banner{border-bottom:1px solid #e0e9e7;padding:0 0 15px;margin-bottom:14px}
+  .content{display:grid!important;grid-template-columns:minmax(255px,1fr) minmax(390px,418px) minmax(285px,.97fr)!important;gap:clamp(18px,2.35vw,38px)!important;align-items:start;padding-top:14px!important}
+  .content>.copy,.content>.side{display:none!important}
+  .desktop-hero,.desktop-aside{display:block!important;min-width:0}
+  .desktop-hero{padding:70px 0 0 3px}
+  .desktop-kicker{font-size:11px;letter-spacing:.11em;font-weight:900;color:#007966;white-space:nowrap}
+  .desktop-kicker span{color:#568278;font-weight:700}
+  .desktop-hero h1{font-size:clamp(37px,3.5vw,56px);line-height:1.16;letter-spacing:-.065em;margin:21px 0 0;color:#19333a;font-weight:880}
+  .desktop-hero h1 em{font-style:normal;color:#087665}
+  .desktop-rule{display:block;margin:26px 0 26px;background:#58b7a3;width:43px;height:4px;border-radius:4px}
+  .desktop-tagline{font-size:clamp(25px,2.4vw,38px);line-height:1.37;letter-spacing:-.06em;margin:0;color:#19383a;font-weight:840}
+  .desktop-tagline strong{color:#007e69;font-weight:870}
+  .desktop-intro{font-size:clamp(14px,1.13vw,17px);line-height:1.78;max-width:405px;letter-spacing:-.022em;color:#4d6b6a;margin:25px 0 22px}
+  .desktop-intro b{color:#205750}
+  .desktop-actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:22px 0 0}
+  .desktop-actions button{border-radius:9px;padding:11px 13px;min-height:46px;font-size:13px;line-height:1.5;font-weight:810;cursor:pointer}
+  .desktop-start{background:#087f6b;color:#fff;border:1px solid #087f6b;flex:1 1 176px}
+  .desktop-start:hover{background:#076a59}
+  .desktop-see{background:rgba(255,255,255,.75);color:#176e61;border:1px solid #cbdfda;flex:1 1 124px}
+  .desktop-see:hover{background:#e7f4ef}
+  .desktop-beforeafter{display:grid;grid-template-columns:minmax(0,1fr) 21px minmax(0,1fr);gap:7px;align-items:center;border:1px solid #d8e7e2;background:#fff;border-radius:13px;padding:16px 11px;margin-top:34px}
+  .desktop-beforeafter>div{display:flex;flex-direction:column;gap:7px;min-width:0}
+  .desktop-beforeafter small{font-size:11px;color:#75918a;font-weight:750}
+  .desktop-beforeafter strong{font-size:13px;line-height:1.4;color:#234b47;letter-spacing:-.035em}
+  .desktop-beforeafter>div:last-child strong{color:#087a67}
+  .desktop-forward{color:#21947b;font-weight:750;font-size:20px;text-align:center}
+  .desktop-inline-note{margin:14px 4px 0;font-size:11.5px;line-height:1.72;color:#6c8580}
+  .demo-column{align-self:start;min-width:0}
+  .demo-tabs{margin-bottom:11px;gap:7px}
+  .demo-tabs button{font-size:13px;min-height:46px;border-radius:10px}
+  .phone{background:#fff;box-shadow:0 18px 42px rgba(24,58,53,.10);border:1px solid #d8e6e3}
+  .phone-caption{margin-top:12px;font-size:12px;color:#6a807a;line-height:1.5}
+  .desktop-aside{padding:72px 0 0;display:flex!important;flex-direction:column;gap:18px}
+  .desktop-panel{background:#fff;border:1px solid #dce7e5;border-radius:19px;padding:22px clamp(19px,2vw,26px);box-shadow:0 4px 15px rgba(39,70,65,.035)}
+  .desktop-section-label{font-size:10.5px;letter-spacing:.085em;font-weight:900;color:#0b8d75}
+  .desktop-section-label span{color:#8b9f9a;font-weight:650;letter-spacing:0}
+  .desktop-panel h2{font-size:20px;line-height:1.38;letter-spacing:-.04em;margin:10px 0 19px;color:#19373c}
+  .desktop-keypoints{list-style:none;padding:0;margin:0}
+  .desktop-keypoints li{display:grid;grid-template-columns:43px 1fr;gap:13px;align-items:start;padding:13px 0;border-bottom:1px solid #edf3f1}
+  .desktop-keypoints li:first-child{padding-top:0}
+  .desktop-keypoints li:last-child{border:0;padding-bottom:0}
+  .desktop-mini-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:#e5f5ef;color:#0a8069;font-size:12px;font-weight:900}
+  .desktop-keypoints strong{display:block;font-size:14.5px;color:#213e40;line-height:1.48}
+  .desktop-keypoints p{margin:5px 0 0;color:#69817c;font-size:12.5px;line-height:1.52}
+  .desktop-flow-summary{padding:11px 8px;margin:19px 0 0;border-radius:8px;background:#f2f8f6;color:#52766e;text-align:center;font-size:11px;line-height:1.45;font-weight:750;white-space:nowrap}
+  .desktop-flow-summary span{color:#16816d;padding:0 2px}
+  .desktop-example .desktop-section-label{color:#648f86}
+  .desktop-example h2{margin:9px 0 16px;font-size:19px}
+  .desktop-variable-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .desktop-variable-grid>div{border:1px solid #deece8;background:#f6fbf9;border-radius:11px;padding:13px 10px;text-align:center;display:flex;flex-direction:column;gap:5px}
+  .desktop-variable-grid span{font-size:12px;color:#607c74}
+  .desktop-variable-grid b{font-size:26px;letter-spacing:-.025em;color:#087a64}
+  .desktop-example-arrow{color:#91c9b7;font-size:24px;font-weight:850;text-align:center;line-height:1.25;padding:6px}
+  .desktop-return{border-radius:12px;background:#e8f7f1;padding:14px 13px;display:flex;align-items:baseline;justify-content:space-between;gap:9px}
+  .desktop-return span{color:#366b62;font-size:13px;font-weight:800;line-height:1.35}
+  .desktop-return strong{white-space:nowrap;color:#087963;letter-spacing:-.045em;font-size:29px}
+  .desktop-example-foot{font-size:11.5px;color:#728982;line-height:1.65;margin:11px 0 0}
+  .desktop-side-foot{margin:0 5px;font-size:11.5px;color:#728984;line-height:1.6}
+  .bottomnote{margin-top:31px}
+}
+@media (min-width:1100px) and (max-width:1300px){
+  .content{grid-template-columns:minmax(225px,1fr) minmax(385px,400px) minmax(239px,.96fr)!important;gap:17px!important}
+  .desktop-hero{padding-top:58px}
+  .desktop-aside{padding-top:60px}
+  .desktop-hero h1{font-size:39px}
+  .desktop-tagline{font-size:26px}
+  .desktop-intro{font-size:14px}
+  .desktop-panel{padding:18px}
+  .desktop-keypoints p{font-size:12px}
+  .desktop-flow-summary{white-space:normal;font-size:10.8px}
+  .desktop-return{flex-direction:column;align-items:stretch}
+  .desktop-return strong{align-self:flex-end}
+}
+@media(prefers-reduced-motion:reduce){.desktop-actions button{transition:none}}
 </style>
 </head>
 <body>
@@ -290,6 +372,20 @@
   <div class="topnote">하나증권V 연계 제안 | 더 편리한 금융</div>
 </header>
 <div class="content">
+<aside class="desktop-hero" aria-labelledby="desktopHeroTitle">
+  <div class="desktop-kicker">HANA SECURITIES V <span>· SERVICE CONCEPT</span></div>
+  <h1 id="desktopHeroTitle">투자결정<br><em>리허설</em></h1>
+  <span class="desktop-rule" aria-hidden="true"></span>
+  <h2 class="desktop-tagline">주문은 그대로,<br><strong>판단은 더 명확하게.</strong></h2>
+  <p class="desktop-intro">주문 직전, 주가·환율과 거래비용이 <b>내 원화 손익에 미치는 영향</b>을 직접 확인합니다.</p>
+  <div class="desktop-actions"><button type="button" class="desktop-start" id="desktopStart">처음부터 체험하기 <span aria-hidden="true">→</span></button><button type="button" class="desktop-see" id="desktopSee">손익 예시 보기</button></div>
+  <div class="desktop-beforeafter" aria-label="기존 주문 기능과 제안 서비스 비교">
+    <div><small>기존 주문 정보</small><strong>얼마에 매수하는가?</strong></div>
+    <span class="desktop-forward" aria-hidden="true">→</span>
+    <div><small>투자결정 리허설</small><strong>조건이 바뀌면 손익은?</strong></div>
+  </div>
+  <p class="desktop-inline-note">기존 주문은 그대로 유지하고, 이해가 필요한 순간에만 선택하여 이용합니다.</p>
+</aside>
   <aside class="copy" aria-labelledby="proposalTitle">
   <div class="eyebrow">HANA SECURITIES V · SERVICE CONCEPT</div>
   <h1 id="proposalTitle">투자결정 <em>리허설</em></h1>
@@ -404,6 +500,30 @@
 </div></section>
   <div class="phone-caption">주문 정보를 유지한 채 비용 → 시장 변화 → 손익의 원인을 확인합니다.</div>
 </div>
+<aside class="desktop-aside" aria-label="핵심 기능과 원화 손익 계산 예시">
+  <section class="desktop-panel desktop-core">
+    <div class="desktop-section-label">HOW IT WORKS <span>· 핵심 기능</span></div>
+    <h2>거래 전, 세 가지만 확인하세요.</h2>
+    <ol class="desktop-keypoints">
+      <li><span class="desktop-mini-icon">01</span><div><strong>주문값 그대로</strong><p>입력한 가격·수량으로 예상 총지출 확인</p></div></li>
+      <li><span class="desktop-mini-icon">02</span><div><strong>주가·환율 직접 조절</strong><p>단독·동시 변화에 따른 원화 손익 비교</p></div></li>
+      <li><span class="desktop-mini-icon">03</span><div><strong>결과와 원인 확인</strong><p>주가·환율·비용의 영향을 구분해 분석</p></div></li>
+    </ol>
+    <p class="desktop-flow-summary">주문 <span>→</span> 비용 <span>→</span> 변화 <span>→</span> 분석 <span>→</span> 주문 복귀</p>
+  </section>
+  <section class="desktop-panel desktop-example">
+    <div class="desktop-section-label">ONE SIMPLE EXAMPLE</div>
+    <h2>주가가 올라도, 원화 수익은 다릅니다.</h2>
+    <div class="desktop-variable-grid">
+      <div><span>주가</span><b>+10%</b></div>
+      <div><span>환율</span><b>−5%</b></div>
+    </div>
+    <div class="desktop-example-arrow" aria-hidden="true">↓</div>
+    <div class="desktop-return"><span>비용 반영 원화 수익률</span><strong>약 +3.9%</strong></div>
+    <p class="desktop-example-foot">미국주식 $100 × 2주 · 1,400원/USD · 매매·환전비용 반영한 설명용 계산</p>
+  </section>
+  <p class="desktop-side-foot">미래 수익 예측이 아닌, 이용자가 설정한 조건에 따른 계산 결과입니다.</p>
+</aside>
 <aside class="side" aria-label="서비스 이용 과정과 기대효과">
   <section class="flow-panel" aria-labelledby="flowTitle">
     <div class="panel-heading"><h2 id="flowTitle">4단계로 이해하는 투자결정</h2><span>원하는 단계에서 시작할 수 있습니다.</span></div>
@@ -488,5 +608,16 @@ document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',(
 const startButton=$('startWalkthrough');if(startButton)startButton.addEventListener('click',()=>{showStep(0);$('phonePreview').scrollIntoView({behavior:'smooth',block:'start'});});
 const exampleButton=$('showExample');if(exampleButton)exampleButton.addEventListener('click',()=>{if(!valid(current())){check();return;}$('stock').value=-10;$('rate').value=-5;document.querySelectorAll('[data-preset]').forEach(b=>b.classList.toggle('active',b.dataset.preset==='both'));showStep(2);$('phonePreview').scrollIntoView({behavior:'smooth',block:'start'});});
 setDock();setActiveTab();render();})();
+</script>
+<script>
+(() => {
+  const start=document.getElementById('desktopStart');
+  const example=document.getElementById('desktopSee');
+  if(start)start.addEventListener('click',()=>document.getElementById('startWalkthrough')?.click());
+  if(example)example.addEventListener('click',()=>{
+    document.getElementById('showExample')?.click();
+    document.querySelector('.demo-tabs [data-jump="3"]')?.click();
+  });
+})();
 </script>
 </body></html>
