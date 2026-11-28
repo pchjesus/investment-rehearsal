@@ -1,4 +1,4 @@
-# 투자결정 리허설 — 서비스 시안·제출 원고 v0.8
+# 투자결정 리허설 — 서비스 시안·제출 원고 v0.9
 
 하나증권 청년 금융 아이디어 공모전 출품 준비를 위한 투자 의사결정 지원 아이디어와 MVP 목업 저장소야.
 
@@ -31,13 +31,19 @@ GitHub Pages: https://pchjesus.github.io/investment-rehearsal/ (또는 `/prototy
 - v0.6: 심사위원용 외부 설명을 정식 서비스 제안 어조로 전면 재구성. 공모전 제출규정·개발 변경기록·실증 전 KPI 패널 제거, 문제 정의·차별점·이용 순서·기대효과·도입 범위로 대체. 외부에서 리허설 체험 및 예시 시나리오로 직접 진입 가능
 - v0.7: 공식 출처 기준 하나증권·토스·미래에셋·키움 기능 비교 및 사실/미확인 구분. A4 3쪽 상당의 제출 원고 개정, 6~10명용 탐색적 사용자 평가 프로토콜·빈 CSV 준비. **고객실험 데이터는 아직 없음.**
 - v0.8: 시나리오를 주가·환율 변화 없음에서 시작하고 선택된 조건을 손익 상단에 명시, 손익 원인의 상대적 영향 크기를 막대그래프로 표시. 미실시 고객조사·임의 목표 수치 대신 서비스 기획상의 예상 문제·대응·성과 측정 방법을 중심으로 제출 원고 개정.
+- v0.9: 심사위원 반론 중심으로 차별화 논리, 하나증권 도입가치, 실행 제약 정리. 웹 외부 설명을 수정하고 제출용 3쪽 원고·발표 Q&A·문서/화면 QA를 일치시킴.
 - 연구자료 내 확인 사실·분석적 가설·추가 검증 항목의 구분은 각 문서의 표시를 따름
 - 사용자 조사 및 사용성 테스트 결과는 아직 없음. `tests/results/`에는 결과를 만들거나 기록하지 않았어.
 - 계산 로직은 기획 목업 수준이며 실제 거래 적용 전 수수료·환율 기준과 예외 조건을 검증해야 해.
 - GitHub Pages는 공개된 참고 목업으로 운영해. **실제 하나증권 앱이 아니며 주문·계좌·실시간 시세·투자 자문 기능은 없어.** 해당 고지는 데모폰 바깥과 README에 표시돼.
 - v0.6 기본 동작은 Chromium에서 모바일 320px/390px, 데스크톱 1200px/1440px으로 검증했어. 실제 고객조사·실계정 연동·실기기·보조기술 검증은 진행하지 않았어.
 
-## 최신 검토문서 (v0.8)
+## 최신 검토문서 (v0.9)
+
+- [최신 3쪽 원고 v0.9](docs/proposal/Hana_Investment_Rehearsal_Submission_Text_v09.md)
+- [심사위원 예상질문·IR 논리](docs/ir/V09_JURY_QA_AND_IMPLEMENTATION.md)
+- [기획서-UI 정합성 및 QA](docs/roadmap/V09_FINAL_REVIEW_QA.md)
+
 
 - [v0.8 제출용 원고](docs/proposal/Hana_Investment_Rehearsal_Submission_Text_v08.md)
 - [v0.8 UX·계산 QA](docs/roadmap/V08_UX_PROPOSAL_QA.md)
@@ -54,7 +60,7 @@ GitHub Pages: https://pchjesus.github.io/investment-rehearsal/ (또는 `/prototy
 
 | 경로 | 내용 |
 |---|---|
-| `prototype/` | 실행 가능한 v0.8 HTML MVP |
+| `prototype/` | 실행 가능한 v0.9 HTML MVP |
 | `assets/ui/` | 모바일 UI 시안 |
 | `docs/proposal/` | 제출 기획서 PDF 및 v0.7 편집용 원고 |
 | `docs/research/` | 경쟁 서비스 비교 및 근거자료 |
