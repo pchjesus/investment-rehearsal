@@ -1,0 +1,11 @@
+participant_id,experience_level,order,cards_case,ui_case,card_t1_correct,card_t2_correct,card_t3_correct,card_seconds,ui_t1_correct,ui_t2_correct,ui_t3_correct,ui_t4_return_independent,ui_seconds,prediction_misread,observed_frictions,positive_feedback,participant_quote_consented,test_date,observer_notes
+P01,,CARD_A_THEN_UI_B,A,B,,,,,,,,,,,,,,,
+P02,,UI_A_THEN_CARD_B,B,A,,,,,,,,,,,,,,,
+P03,,CARD_B_THEN_UI_A,B,A,,,,,,,,,,,,,,,
+P04,,UI_B_THEN_CARD_A,A,B,,,,,,,,,,,,,,,
+P05,,CARD_A_THEN_UI_B,A,B,,,,,,,,,,,,,,,
+P06,,UI_A_THEN_CARD_B,B,A,,,,,,,,,,,,,,,
+P07,,CARD_B_THEN_UI_A,B,A,,,,,,,,,,,,,,,
+P08,,UI_B_THEN_CARD_A,A,B,,,,,,,,,,,,,,,
+P09,,CARD_A_THEN_UI_B,A,B,,,,,,,,,,,,,,,
+P10,,UI_A_THEN_CARD_B,B,A,,,,,,,,,,,,,,,
